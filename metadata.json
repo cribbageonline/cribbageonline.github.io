@@ -1,0 +1,6 @@
+{
+  "name": "Cribbage Parlor",
+  "description": "A complete classic two-player Cribbage card game featuring a walnut pegboard, smart computer opponent, optional Muggins scoring, and career stats.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
