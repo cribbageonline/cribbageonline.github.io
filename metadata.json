@@ -1,0 +1,6 @@
+{
+  "name": "Cribbage Parlor",
+  "description": "Play classic two-player Cribbage free on a walnut pegboard with smart AI, Muggins mode, exact hand breakdowns, rules guide, strategy, and career tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
